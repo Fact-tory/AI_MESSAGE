@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:python.langchain.com)",
+      "WebFetch(domain:langraph-doc.vercel.app)",
+      "Bash(xargs:*)",
+      "Bash(find:*)",
+      "Bash(git remote add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

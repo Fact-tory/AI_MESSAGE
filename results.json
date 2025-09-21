@@ -1,0 +1,830 @@
+[
+  {
+    "sample": {
+      "title": "한국은행 기준금리 3.5%로 동결... '고금리 장기화' 우려",
+      "content": "한국은행이 19일 기준금리를 3.5%로 동결했다고 발표했습니다. 이는 지난 1월 이후 8개월 만에 금리 동결 결정입니다. 하지만 시장에서는 고금리 정책이 장기화될 수 있다는 우려가 확산되고 있습니다. 한국은행 관계자는 '물가 안정이 우선'이라며 신중한 접근을 강조했습니다. 경제 전문가들은 내년 상반기까지는 금리 인하가 어려울 것으로 전망하고 있습니다. 금융시장에서는 이번 결정이 예상된 것이었지만, 향후 금리 정책 방향에 대한 불확실성이 지속되고 있습니다. 특히 미국 연방준비제도(Fed)의 금리 정책과의 괴리가 확대되면서 환율 변동성도 우려되고 있습니다. 국내 기업들은 높은 금리로 인한 자금 조달 비용 증가에 부담을 느끼고 있으며, 소비자들도 대출 금리 상승으로 인한 부담이 가중되고 있습니다. 부동산 시장에서는 금리 상승으로 인한 거래량 감소와 가격 하락 압력이 지속되고 있어 시장 참여자들의 관심이 집중되고 있습니다. 한국은행은 이번 금리 동결 결정과 함께 향후 정책 방향에 대한 신호를 시장에 전달했습니다. 물가 상승률이 목표치인 2%를 상회하는 상황에서 금리 정책의 신중함이 더욱 중요해지고 있습니다. 국제 금융시장의 불안정성과 국내 경제 상황을 종합적으로 고려한 결정으로 평가됩니다. 전문가들은 앞으로도 물가 동향과 경제 지표를 면밀히 관찰하며 정책을 조정할 것으로 예상하고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000001",
+      "outlet": "연합뉴스",
+      "author": "김경민",
+      "category": "경제",
+      "published_at": "2025-01-19T14:30:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "59a9a7b7-23e5-4641-9d8f-4c13b76fbb86",
+      "timestamp": "2025-09-20T00:57:08.120639",
+      "processing_time": 15.421561292008846,
+      "category": {
+        "category": "경제",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "부정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.8
+      },
+      "keywords": [
+        {
+          "term": "한국은행",
+          "importance": 1.2000000000000002,
+          "sentence": "한국은행은 이번 금리 동결 결정과 함께 향후 정책 방향에 대한 신호를 시장에 전달했습니다"
+        },
+        {
+          "term": "금융시장",
+          "importance": 1.1500000000000001,
+          "sentence": "금융시장에서는 이번 결정이 예상된 것이었지만, 향후 금리 정책 방향에 대한 불확실성이 지속되고 있습니다"
+        },
+        {
+          "term": "동결",
+          "importance": 1.1,
+          "sentence": "한국은행은 이번 금리 동결 결정과 함께 향후 정책 방향에 대한 신호를 시장에 전달했습니다"
+        },
+        {
+          "term": "기준금리",
+          "importance": 1.0,
+          "sentence": "한국은행이 19일 기준금리를 3.5%로 동결했다고 발표했습니다"
+        },
+        {
+          "term": "부동산 시장",
+          "importance": 1.0,
+          "sentence": "부동산 시장에서는 금리 상승으로 인한 거래량 감소와 가격 하락 압력이 지속되고 있어 시장 참여자들의 관심이 집중되고 있습니다"
+        },
+        {
+          "term": "물가 안정",
+          "importance": 0.9,
+          "sentence": "한국은행 관계자는 '물가 안정이 우선'이라며 신중한 접근을 강조했습니다"
+        },
+        {
+          "term": "금리 인하",
+          "importance": 0.9,
+          "sentence": "경제 전문가들은 내년 상반기까지는 금리 인하가 어려울 것으로 전망하고 있습니다"
+        },
+        {
+          "term": "고금리",
+          "importance": 0.8,
+          "sentence": "하지만 시장에서는 고금리 정책이 장기화될 수 있다는 우려가 확산되고 있습니다"
+        }
+      ],
+      "summary": {
+        "summary": "한국은행은 19일 기준금리를 3.5%로 동결하며 8개월 연속 동결 기조를 유지했습니다. 이는 물가 안정을 최우선으로 고려한 결정으로, 고금리 장기화 및 환율 변동성 확대에 대한 우려가 제기되고 있습니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:57:08.126451"
+  },
+  {
+    "sample": {
+      "title": "국정감사서 '윤석열 대통령 탄핵' 논의... 여야 격돌",
+      "content": "국정감사에서 윤석열 대통령 탄핵 논의가 본격화되면서 여야 간 격돌이 예상됩니다. 더불어민주당은 대통령의 각종 의혹을 제기하며 탄핵 절차를 검토하겠다고 밝혔습니다. 국민의힘은 이에 대해 정치적 공세라며 강력히 반발하고 있습니다. 정치권에서는 향후 국정 운영에 미칠 영향을 우려하고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000002",
+      "outlet": "조선일보",
+      "author": "박정수",
+      "category": "정치",
+      "published_at": "2025-01-19T16:45:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "72590a38-34c0-4ea8-952f-9149a4c236e7",
+      "timestamp": "2025-09-20T00:57:19.073560",
+      "processing_time": 10.946805624989793,
+      "category": {
+        "category": "정치",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "부정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "보수",
+        "bias_score": 0.4,
+        "bias_indicators": [
+          "특정 정당 지지",
+          "특정 이데올로기"
+        ],
+        "objectivity_score": 0.6,
+        "factual_content_ratio": 0.7
+      },
+      "keywords": [
+        {
+          "term": "탄핵",
+          "importance": 1.1,
+          "sentence": "더불어민주당은 대통령의 각종 의혹을 제기하며 탄핵 절차를 검토하겠다고 밝혔습니다"
+        },
+        {
+          "term": "윤석열 대통령",
+          "importance": 1.05,
+          "sentence": "국정감사에서 윤석열 대통령 탄핵 논의가 본격화되면서 여야 간 격돌이 예상됩니다"
+        },
+        {
+          "term": "더불어민주당",
+          "importance": 1.05,
+          "sentence": "더불어민주당은 대통령의 각종 의혹을 제기하며 탄핵 절차를 검토하겠다고 밝혔습니다"
+        },
+        {
+          "term": "국정감사",
+          "importance": 1.0,
+          "sentence": "국정감사에서 윤석열 대통령 탄핵 논의가 본격화되면서 여야 간 격돌이 예상됩니다"
+        },
+        {
+          "term": "정치적 공세",
+          "importance": 0.9500000000000001,
+          "sentence": "국민의힘은 이에 대해 정치적 공세라며 강력히 반발하고 있습니다"
+        },
+        {
+          "term": "국민의힘",
+          "importance": 0.9,
+          "sentence": "국민의힘은 이에 대해 정치적 공세라며 강력히 반발하고 있습니다"
+        },
+        {
+          "term": "여야",
+          "importance": 0.9,
+          "sentence": "국정감사에서 윤석열 대통령 탄핵 논의가 본격화되면서 여야 간 격돌이 예상됩니다"
+        },
+        {
+          "term": "의혹",
+          "importance": 0.9,
+          "sentence": "더불어민주당은 대통령의 각종 의혹을 제기하며 탄핵 절차를 검토하겠다고 밝혔습니다"
+        }
+      ],
+      "summary": {
+        "summary": "국정감사에서 더불어민주당이 윤석열 대통령의 의혹을 제기하며 탄핵 절차 검토를 시사하자, 국민의힘은 정치 공세라며 반발하고 있어 여야 간 격돌이 예상됩니다. 이 사안은 향후 국정 운영에 영향을 미칠 것으로 보입니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:57:19.074754"
+  },
+  {
+    "sample": {
+      "title": "서울 지하철 2호선 운행 중단... 승객 대피 완료",
+      "content": "서울 지하철 2호선에서 전동차 고장으로 인한 운행 중단 사고가 발생했습니다. 사고 당시 승객들은 안전하게 대피했으며 부상자는 없는 것으로 확인되었습니다. 서울교통공사는 긴급 점검을 실시하고 있으며, 정상 운행 재개 시점은 아직 미정입니다. 시민들은 대체 교통수단을 이용해야 하는 상황입니다.",
+      "url": "https://n.news.naver.com/article/001/0015000003",
+      "outlet": "중앙일보",
+      "author": "이민호",
+      "category": "사회",
+      "published_at": "2025-01-19T18:20:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "252173e9-9008-4532-bbb4-61162f48eee1",
+      "timestamp": "2025-09-20T00:57:31.545018",
+      "processing_time": 12.470299749998958,
+      "category": {
+        "category": "사회",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "부정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.9
+      },
+      "keywords": [
+        {
+          "term": "서울 지하철 2호선",
+          "importance": 1.05,
+          "sentence": "서울 지하철 2호선에서 전동차 고장으로 인한 운행 중단 사고가 발생했습니다"
+        },
+        {
+          "term": "전동차 고장",
+          "importance": 1.05,
+          "sentence": "서울 지하철 2호선에서 전동차 고장으로 인한 운행 중단 사고가 발생했습니다"
+        },
+        {
+          "term": "운행 중단",
+          "importance": 1.0,
+          "sentence": "서울 지하철 2호선에서 전동차 고장으로 인한 운행 중단 사고가 발생했습니다"
+        },
+        {
+          "term": "서울교통공사",
+          "importance": 0.9500000000000001,
+          "sentence": "서울교통공사는 긴급 점검을 실시하고 있으며, 정상 운행 재개 시점은 아직 미정입니다"
+        },
+        {
+          "term": "정상 운행 재개",
+          "importance": 0.9500000000000001,
+          "sentence": "서울교통공사는 긴급 점검을 실시하고 있으며, 정상 운행 재개 시점은 아직 미정입니다"
+        },
+        {
+          "term": "대체 교통수단",
+          "importance": 0.9500000000000001,
+          "sentence": "시민들은 대체 교통수단을 이용해야 하는 상황입니다."
+        },
+        {
+          "term": "긴급 점검",
+          "importance": 0.9,
+          "sentence": "서울교통공사는 긴급 점검을 실시하고 있으며, 정상 운행 재개 시점은 아직 미정입니다"
+        },
+        {
+          "term": "승객 대피",
+          "importance": 0.5,
+          "sentence": "서울 지하철 2호선에서 전동차 고장으로 인한 운행 중단 사고가 발생했습니다"
+        }
+      ],
+      "summary": {
+        "summary": "서울 지하철 2호선에서 전동차 고장으로 운행이 중단되었으며, 승객들은 안전하게 대피했고 부상자는 없었습니다. 서울교통공사는 긴급 점검 중이며 정상 운행 재개 시점은 미정입니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:57:31.549714"
+  },
+  {
+    "sample": {
+      "title": "BTS 정국, 군 복무 중에도 '세계적 영향력' 지속",
+      "content": "BTS 정국이 군 복무 중에도 세계적인 영향력을 지속하고 있습니다. 최근 발표된 글로벌 아이돌 순위에서 정국이 1위를 차지했으며, 소셜미디어 팔로워 수도 계속 증가하고 있습니다. 팬들은 정국의 군 복무 완료를 기다리며 지속적인 관심을 보이고 있습니다. 업계에서는 정국의 복귀 후 활동에 대한 기대감이 높아지고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000004",
+      "outlet": "스포츠조선",
+      "author": "최유진",
+      "category": "문화",
+      "published_at": "2025-01-19T20:15:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "b75ff3cf-1f47-41af-b67a-aab542379743",
+      "timestamp": "2025-09-20T00:57:46.704492",
+      "processing_time": 15.154476666008122,
+      "category": {
+        "category": "사회",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "긍정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.8
+      },
+      "keywords": [
+        {
+          "term": "정국",
+          "importance": 1.2500000000000002,
+          "sentence": "최근 발표된 글로벌 아이돌 순위에서 정국이 1위를 차지했으며, 소셜미디어 팔로워 수도 계속 증가하고 있습니다"
+        },
+        {
+          "term": "군 복무",
+          "importance": 1.1,
+          "sentence": "팬들은 정국의 군 복무 완료를 기다리며 지속적인 관심을 보이고 있습니다"
+        },
+        {
+          "term": "글로벌 아이돌 순위",
+          "importance": 1.1,
+          "sentence": "최근 발표된 글로벌 아이돌 순위에서 정국이 1위를 차지했으며, 소셜미디어 팔로워 수도 계속 증가하고 있습니다"
+        },
+        {
+          "term": "소셜미디어",
+          "importance": 1.05,
+          "sentence": "최근 발표된 글로벌 아이돌 순위에서 정국이 1위를 차지했으며, 소셜미디어 팔로워 수도 계속 증가하고 있습니다"
+        },
+        {
+          "term": "BTS",
+          "importance": 0.9,
+          "sentence": "BTS 정국이 군 복무 중에도 세계적인 영향력을 지속하고 있습니다"
+        },
+        {
+          "term": "팬",
+          "importance": 0.8,
+          "sentence": "팬들은 정국의 군 복무 완료를 기다리며 지속적인 관심을 보이고 있습니다"
+        },
+        {
+          "term": "활동",
+          "importance": 0.8,
+          "sentence": "업계에서는 정국의 복귀 후 활동에 대한 기대감이 높아지고 있습니다."
+        },
+        {
+          "term": "기대감",
+          "importance": 0.8,
+          "sentence": "업계에서는 정국의 복귀 후 활동에 대한 기대감이 높아지고 있습니다."
+        }
+      ],
+      "summary": {
+        "summary": "BTS 정국이 군 복무 중에도 글로벌 아이돌 순위 1위를 차지하며 세계적인 영향력을 이어가고 있습니다. 팬들의 지속적인 관심과 함께 복귀 후 활동에 대한 기대감도 높아지고 있습니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:57:46.705337"
+  },
+  {
+    "sample": {
+      "title": "코스피 2,500선 돌파... 외국인 매수세 지속",
+      "content": "코스피가 2,500선을 돌파하며 상승세를 이어가고 있습니다. 외국인 투자자들의 매수세가 지속되면서 시장에 긍정적 신호를 보내고 있습니다. 증권업계는 올해 상반기 코스피 2,600선 돌파를 전망하고 있습니다. 개인투자자들도 적극적인 투자를 이어가고 있어 시장 활황세가 계속될 것으로 예상됩니다.",
+      "url": "https://n.news.naver.com/article/001/0015000005",
+      "outlet": "매일경제",
+      "author": "정수현",
+      "category": "경제",
+      "published_at": "2025-01-19T21:30:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "c5d1c4ac-9a4f-4e43-8ee2-2365df9815b7",
+      "timestamp": "2025-09-20T00:57:58.489200",
+      "processing_time": 11.783984832989518,
+      "category": {
+        "category": "경제",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "긍정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.8
+      },
+      "keywords": [
+        {
+          "term": "2,500선",
+          "importance": 1.05,
+          "sentence": "코스피가 2,500선을 돌파하며 상승세를 이어가고 있습니다"
+        },
+        {
+          "term": "외국인 투자자",
+          "importance": 1.05,
+          "sentence": "외국인 투자자들의 매수세가 지속되면서 시장에 긍정적 신호를 보내고 있습니다"
+        },
+        {
+          "term": "코스피",
+          "importance": 1.0,
+          "sentence": "증권업계는 올해 상반기 코스피 2,600선 돌파를 전망하고 있습니다"
+        },
+        {
+          "term": "2,600선",
+          "importance": 0.9500000000000001,
+          "sentence": "증권업계는 올해 상반기 코스피 2,600선 돌파를 전망하고 있습니다"
+        },
+        {
+          "term": "시장 활황세",
+          "importance": 0.9500000000000001,
+          "sentence": "개인투자자들도 적극적인 투자를 이어가고 있어 시장 활황세가 계속될 것으로 예상됩니다."
+        },
+        {
+          "term": "매수세",
+          "importance": 0.9,
+          "sentence": "외국인 투자자들의 매수세가 지속되면서 시장에 긍정적 신호를 보내고 있습니다"
+        },
+        {
+          "term": "증권업계",
+          "importance": 0.9,
+          "sentence": "증권업계는 올해 상반기 코스피 2,600선 돌파를 전망하고 있습니다"
+        },
+        {
+          "term": "개인투자자",
+          "importance": 0.9,
+          "sentence": "개인투자자들도 적극적인 투자를 이어가고 있어 시장 활황세가 계속될 것으로 예상됩니다."
+        }
+      ],
+      "summary": {
+        "summary": "코스피가 외국인 투자자들의 지속적인 매수세에 힘입어 2,500선을 돌파하며 상승세를 이어가고 있습니다. 증권업계는 올해 상반기 2,600선 돌파를 전망하며, 개인 투자자들의 적극적인 참여로 시장 활황세가 지속될 것으로 예상됩니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:57:58.498614"
+  },
+  {
+    "sample": {
+      "title": "국회 법사위, 'AI 규제법' 심의 시작... 기술발전 vs 안전성",
+      "content": "국회 법제사법위원회에서 인공지능(AI) 규제법안 심의가 시작되었습니다. 기술 발전을 촉진해야 한다는 의견과 안전성을 우선해야 한다는 의견이 대립하고 있습니다. IT업계는 과도한 규제가 기술 발전을 저해할 수 있다고 우려하고 있습니다. 반면 시민단체들은 AI의 부작용을 방지하기 위한 규제가 필요하다고 주장하고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000006",
+      "outlet": "한국경제",
+      "author": "김태현",
+      "category": "정치",
+      "published_at": "2025-01-19T22:45:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "d7b9a98b-38b0-40ac-85a3-7e5c64707bca",
+      "timestamp": "2025-09-20T00:58:11.156370",
+      "processing_time": 12.656595292006386,
+      "category": {
+        "category": "정치",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "중립",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.8
+      },
+      "keywords": [
+        {
+          "term": "기술 발전",
+          "importance": 1.2000000000000002,
+          "sentence": "기술 발전을 촉진해야 한다는 의견과 안전성을 우선해야 한다는 의견이 대립하고 있습니다"
+        },
+        {
+          "term": "법제사법위원회",
+          "importance": 1.05,
+          "sentence": "국회 법제사법위원회에서 인공지능(AI) 규제법안 심의가 시작되었습니다"
+        },
+        {
+          "term": "인공지능",
+          "importance": 1.0,
+          "sentence": "국회 법제사법위원회에서 인공지능(AI) 규제법안 심의가 시작되었습니다"
+        },
+        {
+          "term": "AI",
+          "importance": 1.0,
+          "sentence": "반면 시민단체들은 AI의 부작용을 방지하기 위한 규제가 필요하다고 주장하고 있습니다."
+        },
+        {
+          "term": "규제법안",
+          "importance": 1.0,
+          "sentence": "국회 법제사법위원회에서 인공지능(AI) 규제법안 심의가 시작되었습니다"
+        },
+        {
+          "term": "안전성",
+          "importance": 0.9,
+          "sentence": "기술 발전을 촉진해야 한다는 의견과 안전성을 우선해야 한다는 의견이 대립하고 있습니다"
+        },
+        {
+          "term": "IT업계",
+          "importance": 0.9,
+          "sentence": "IT업계는 과도한 규제가 기술 발전을 저해할 수 있다고 우려하고 있습니다"
+        },
+        {
+          "term": "시민단체",
+          "importance": 0.9,
+          "sentence": "반면 시민단체들은 AI의 부작용을 방지하기 위한 규제가 필요하다고 주장하고 있습니다."
+        }
+      ],
+      "summary": {
+        "summary": "국회 법제사법위원회에서 인공지능(AI) 규제법안 심의가 시작되었으며, 기술 발전 촉진과 안전성 확보라는 두 가지 상반된 입장이 대립하고 있습니다. IT업계는 과도한 규제가 기술 발전을 저해할 수 있다고 우려하는 반면, 시민단체는 AI 부작용 방지를 위한 규제의 필요성을 강조하고 있습니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:58:11.157618"
+  },
+  {
+    "sample": {
+      "title": "서울시, '무상급식 전면 확대' 발표... 예산 1조원 투입",
+      "content": "서울시가 무상급식을 전면 확대한다고 발표했습니다. 올해 예산 1조원을 투입하여 모든 초중고 학생들에게 무상급식을 제공할 계획입니다. 학부모들은 교육비 부담이 줄어들 것이라며 환영하고 있습니다. 서울시는 이번 정책으로 교육 격차 해소에 기여할 것으로 기대하고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000007",
+      "outlet": "서울신문",
+      "author": "박지영",
+      "category": "사회",
+      "published_at": "2025-01-19T23:10:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "72d4bbc8-88fe-4035-bace-c9839875574f",
+      "timestamp": "2025-09-20T00:58:22.682281",
+      "processing_time": 11.524648833001265,
+      "category": {
+        "category": "사회",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "긍정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.8
+      },
+      "keywords": [
+        {
+          "term": "무상급식",
+          "importance": 1.2000000000000002,
+          "sentence": "올해 예산 1조원을 투입하여 모든 초중고 학생들에게 무상급식을 제공할 계획입니다"
+        },
+        {
+          "term": "예산 1조원",
+          "importance": 1.05,
+          "sentence": "올해 예산 1조원을 투입하여 모든 초중고 학생들에게 무상급식을 제공할 계획입니다"
+        },
+        {
+          "term": "초중고 학생",
+          "importance": 1.05,
+          "sentence": "올해 예산 1조원을 투입하여 모든 초중고 학생들에게 무상급식을 제공할 계획입니다"
+        },
+        {
+          "term": "서울시",
+          "importance": 1.0,
+          "sentence": "서울시는 이번 정책으로 교육 격차 해소에 기여할 것으로 기대하고 있습니다."
+        },
+        {
+          "term": "전면 확대",
+          "importance": 1.0,
+          "sentence": "서울시가 무상급식을 전면 확대한다고 발표했습니다"
+        },
+        {
+          "term": "교육비 부담",
+          "importance": 0.9500000000000001,
+          "sentence": "학부모들은 교육비 부담이 줄어들 것이라며 환영하고 있습니다"
+        },
+        {
+          "term": "교육 격차 해소",
+          "importance": 0.9500000000000001,
+          "sentence": "서울시는 이번 정책으로 교육 격차 해소에 기여할 것으로 기대하고 있습니다."
+        }
+      ],
+      "summary": {
+        "summary": "서울시가 올해 1조원의 예산을 투입하여 모든 초중고 학생들에게 무상급식을 전면 확대한다고 발표했습니다. 이 정책은 학부모들의 교육비 부담을 줄이고 교육 격차 해소에 기여할 것으로 기대됩니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:58:22.688328"
+  },
+  {
+    "sample": {
+      "title": "넷플릭스 한국 드라마 '퀸메이커' 글로벌 인기... 시청률 1위",
+      "content": "넷플릭스 한국 드라마 '퀸메이커'가 글로벌 시청률 1위를 차지하며 화제가 되고 있습니다. 해외 시청자들은 한국 드라마의 높은 완성도에 주목하고 있습니다. 제작진은 이번 성공을 바탕으로 더 많은 한국 콘텐츠를 해외에 선보일 계획입니다. K-콘텐츠의 위상이 한층 높아지고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000008",
+      "outlet": "동아일보",
+      "author": "송미경",
+      "category": "문화",
+      "published_at": "2025-01-20T09:30:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "1a1b9ed3-ac4a-444f-bdc3-552e8eac98b1",
+      "timestamp": "2025-09-20T00:58:36.306827",
+      "processing_time": 13.618110666007851,
+      "category": {
+        "category": "문화",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "긍정",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.9
+      },
+      "keywords": [
+        {
+          "term": "한국 드라마",
+          "importance": 1.25,
+          "sentence": "넷플릭스 한국 드라마 '퀸메이커'가 글로벌 시청률 1위를 차지하며 화제가 되고 있습니다"
+        },
+        {
+          "term": "글로벌 시청률",
+          "importance": 1.05,
+          "sentence": "넷플릭스 한국 드라마 '퀸메이커'가 글로벌 시청률 1위를 차지하며 화제가 되고 있습니다"
+        },
+        {
+          "term": "해외 시청자",
+          "importance": 1.05,
+          "sentence": "해외 시청자들은 한국 드라마의 높은 완성도에 주목하고 있습니다"
+        },
+        {
+          "term": "넷플릭스",
+          "importance": 1.0,
+          "sentence": "넷플릭스 한국 드라마 '퀸메이커'가 글로벌 시청률 1위를 차지하며 화제가 되고 있습니다"
+        },
+        {
+          "term": "퀸메이커",
+          "importance": 1.0,
+          "sentence": "넷플릭스 한국 드라마 '퀸메이커'가 글로벌 시청률 1위를 차지하며 화제가 되고 있습니다"
+        },
+        {
+          "term": "콘텐츠",
+          "importance": 1.0,
+          "sentence": "제작진은 이번 성공을 바탕으로 더 많은 한국 콘텐츠를 해외에 선보일 계획입니다"
+        },
+        {
+          "term": "K-콘텐츠",
+          "importance": 0.9,
+          "sentence": "K-콘텐츠의 위상이 한층 높아지고 있습니다."
+        }
+      ],
+      "summary": {
+        "summary": "넷플릭스 한국 드라마 '퀸메이커'가 글로벌 시청률 1위를 기록하며 K-콘텐츠의 위상을 높였습니다. 해외 시청자들은 드라마의 높은 완성도에 주목했으며, 제작진은 이를 발판 삼아 더 많은 한국 콘텐츠를 선보일 예정입니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:58:36.337946"
+  },
+  {
+    "sample": {
+      "title": "원달러 환율 1,300원대 진입... 수출기업 호재",
+      "content": "원달러 환율이 1,300원대에 진입하면서 수출기업들에 호재가 되고 있습니다. 반도체, 자동차 등 주요 수출업체들의 수익성 개선이 예상됩니다. 하지만 수입 의존도가 높은 기업들은 원자재비 상승으로 인한 부담이 우려됩니다. 금융당국은 환율 안정을 위한 모니터링을 강화하고 있습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000009",
+      "outlet": "한국일보",
+      "author": "이동훈",
+      "category": "경제",
+      "published_at": "2025-01-20T11:15:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "f7b28222-6548-4f47-a033-895e352a8ef7",
+      "timestamp": "2025-09-20T00:58:47.161327",
+      "processing_time": 10.820099083008245,
+      "category": {
+        "category": "경제",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "중립",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.8
+      },
+      "keywords": [
+        {
+          "term": "원달러 환율",
+          "importance": 1.05,
+          "sentence": "원달러 환율이 1,300원대에 진입하면서 수출기업들에 호재가 되고 있습니다"
+        },
+        {
+          "term": "1,300원대",
+          "importance": 1.05,
+          "sentence": "원달러 환율이 1,300원대에 진입하면서 수출기업들에 호재가 되고 있습니다"
+        },
+        {
+          "term": "수익성 개선",
+          "importance": 1.05,
+          "sentence": "반도체, 자동차 등 주요 수출업체들의 수익성 개선이 예상됩니다"
+        },
+        {
+          "term": "수출기업",
+          "importance": 1.0,
+          "sentence": "원달러 환율이 1,300원대에 진입하면서 수출기업들에 호재가 되고 있습니다"
+        },
+        {
+          "term": "원자재비 상승",
+          "importance": 0.9500000000000001,
+          "sentence": "하지만 수입 의존도가 높은 기업들은 원자재비 상승으로 인한 부담이 우려됩니다"
+        },
+        {
+          "term": "금융당국",
+          "importance": 0.9,
+          "sentence": "금융당국은 환율 안정을 위한 모니터링을 강화하고 있습니다."
+        },
+        {
+          "term": "환율 안정",
+          "importance": 0.9,
+          "sentence": "금융당국은 환율 안정을 위한 모니터링을 강화하고 있습니다."
+        }
+      ],
+      "summary": {
+        "summary": "원달러 환율이 1,300원대로 상승하면서 수출 기업들의 수익성 개선이 예상되지만, 수입 의존도가 높은 기업들은 원자재비 상승 부담을 우려하고 있습니다. 금융당국은 환율 안정을 위해 모니터링을 강화하고 있습니다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:58:47.165146"
+  },
+  {
+    "sample": {
+      "title": "대통령실, '국정과제 점검회의' 개최... 정책 추진상황 점검",
+      "content": "대통령실이 국정과제 점검회의를 개최하여 주요 정책의 추진상황을 점검했습니다. 경제회생, 일자리 창출, 사회안전망 강화 등 핵심 국정과제들의 진행상황을 검토했습니다. 각 부처는 정책 추진 과정에서 발생한 문제점들을 보고하고 개선방안을 논의했습니다. 대통령실은 올해 하반기까지 주요 국정과제의 성과를 내겠다고 강조했습니다.",
+      "url": "https://n.news.naver.com/article/001/0015000010",
+      "outlet": "경향신문",
+      "author": "강민수",
+      "category": "정치",
+      "published_at": "2025-01-20T13:20:00Z"
+    },
+    "result": {
+      "success": true,
+      "analysis_id": "45e1b074-9975-48e5-aef0-9f6163a823a0",
+      "timestamp": "2025-09-20T00:58:57.795761",
+      "processing_time": 10.630559957993682,
+      "category": {
+        "category": "정치",
+        "confidence": 0.95,
+        "alternatives": []
+      },
+      "sentiment": {
+        "sentiment": "중립",
+        "confidence": 0.9
+      },
+      "bias_analysis": {
+        "political_bias": "중립",
+        "bias_score": 0.0,
+        "bias_indicators": [],
+        "objectivity_score": 0.9,
+        "factual_content_ratio": 0.9
+      },
+      "keywords": [
+        {
+          "term": "대통령실",
+          "importance": 1.2000000000000002,
+          "sentence": "대통령실이 국정과제 점검회의를 개최하여 주요 정책의 추진상황을 점검했습니다"
+        },
+        {
+          "term": "국정과제 점검회의",
+          "importance": 1.05,
+          "sentence": "대통령실이 국정과제 점검회의를 개최하여 주요 정책의 추진상황을 점검했습니다"
+        },
+        {
+          "term": "일자리 창출",
+          "importance": 1.05,
+          "sentence": "경제회생, 일자리 창출, 사회안전망 강화 등 핵심 국정과제들의 진행상황을 검토했습니다"
+        },
+        {
+          "term": "사회안전망 강화",
+          "importance": 1.05,
+          "sentence": "경제회생, 일자리 창출, 사회안전망 강화 등 핵심 국정과제들의 진행상황을 검토했습니다"
+        },
+        {
+          "term": "경제회생",
+          "importance": 1.0,
+          "sentence": "경제회생, 일자리 창출, 사회안전망 강화 등 핵심 국정과제들의 진행상황을 검토했습니다"
+        },
+        {
+          "term": "정책 추진",
+          "importance": 0.9,
+          "sentence": "각 부처는 정책 추진 과정에서 발생한 문제점들을 보고하고 개선방안을 논의했습니다"
+        },
+        {
+          "term": "개선방안",
+          "importance": 0.9,
+          "sentence": "각 부처는 정책 추진 과정에서 발생한 문제점들을 보고하고 개선방안을 논의했습니다"
+        },
+        {
+          "term": "성과",
+          "importance": 0.8,
+          "sentence": "대통령실은 올해 하반기까지 주요 국정과제의 성과를 내겠다고 강조했습니다."
+        }
+      ],
+      "summary": {
+        "summary": "대통령실은 국정과제 점검회의를 열어 경제 회생, 일자리 창출 등 주요 정책의 추진 상황을 점검하고, 각 부처의 문제점 보고 및 개선 방안 논의를 통해 올해 하반기까지 성과를 내겠다고 밝혔다.",
+        "content_type": "사실",
+        "key_points": []
+      },
+      "models_used": [],
+      "processing_steps": [],
+      "error": null
+    },
+    "timestamp": "2025-09-20T00:58:57.799760"
+  }
+]
